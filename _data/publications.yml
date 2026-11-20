@@ -89,7 +89,7 @@
   figure: /assets/img/pubs/26_IdeaVR_VRST.png
   pdf: /papers_pdf/26_IdeaVR_VRST.pdf
   doi: "https://doi.org/10.1145/3822517.3848707"
-  dataset: ""
+  dataset: "https://osf.io/yrtpg/overview?view_only=d924dadd944f40f4a0102b39ceff8082"
   bibtex: |
     @inproceedings{ideavr2026,
       title     = {IdeaVR: Interaction-edge Detection and Early Authentication Using Native Hand Tracking in Virtual Reality},
