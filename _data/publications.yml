@@ -5,6 +5,80 @@
 # `themes`: subset of slugs from _data/projects.yml.
 # Available: mobile-wearable, iot, vehicles, vr-xr.
 
+# ===== 2027 =====
+
+- title: "How Little Is Enough? On-Device Interaction-Edge Hand-Tracking Authentication on a Commercial Virtual Reality Headset"
+  authors: "<strong>Haoran Li</strong>, <strong>Omar Achkar</strong>, Xin Fu, <strong>Kyu In Lee</strong>"
+  venue: Accepted in IEEE International Conference on Consumer Electronics (ICCE)
+  year: 2027
+  themes: [vr-xr, mobile-wearable]
+  figure: /assets/img/pubs/27_HowLittle_ICCE.png
+  pdf: ""
+  doi: ""
+  dataset: ""
+  bibtex: |
+    @inproceedings{howlittle2027,
+      title     = {How Little Is Enough? On-Device Interaction-Edge Hand-Tracking Authentication on a Commercial Virtual Reality Headset},
+      author    = {Li, Haoran and Achkar, Omar and Fu, Xin and Lee, Kyu In},
+      booktitle = {IEEE International Conference on Consumer Electronics (ICCE)},
+      year      = {2027},
+      note      = {To appear}
+    }
+  abstract: >-
+    A study of how much sensing, computation, and enrollment interaction-edge hand-tracking
+    authentication needs, with the full verification path ported to a standalone VR headset.
+    A compact 24 Hz, 11-channel configuration uses 22x less input and 4x fewer parameters
+    while staying within two percentage points of the baseline true acceptance rate at about
+    20 microseconds per decision, whereas cutting enrollment data degrades accuracy substantially.
+
+- title: "On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communications"
+  authors: "Muzamil Raheman Shaik, <strong>Muhammad Baqer Mollah</strong>, Yunpeng Zhang, <strong>Kyu In Lee</strong>"
+  venue: Accepted in IEEE International Conference on Consumer Electronics (ICCE)
+  year: 2027
+  themes: [vehicles]
+  figure: /assets/img/pubs/27_QuantumSafeV2X_ICCE.png
+  pdf: ""
+  doi: ""
+  dataset: ""
+  bibtex: |
+    @inproceedings{quantumsafev2x2027,
+      title     = {On the Impact of Quantum-Safe Authentication for Safety-Critical {V2X} Communications},
+      author    = {Shaik, Muzamil Raheman and Mollah, Muhammad Baqer and Zhang, Yunpeng and Lee, Kyu In},
+      booktitle = {IEEE International Conference on Consumer Electronics (ICCE)},
+      year      = {2027},
+      note      = {To appear}
+    }
+  abstract: >-
+    A simulation study of how post-quantum signature overhead affects basic safety message
+    dissemination over 5G NR-V2X sidelink, comparing ECDSA P-256 with FN-DSA-512 (Falcon) and
+    ML-DSA-44 (Dilithium2) across highway vehicle densities. Measured by packet reception
+    ratio, inter-reception time, and latency, FN-DSA-512 emerges as the viable candidate for
+    high-frequency safety beacons without changes to the sidelink MAC layer.
+
+- title: "EV Charging Network Security by Enhanced PKI with Decentralized Certificates Revocation"
+  authors: "Muzamil Raheman Shaik, <strong>Muhammad Baqer Mollah</strong>, Yunpeng Zhang, Lu Gao, <strong>Kyu In Lee</strong>"
+  venue: Accepted in IEEE International Conference on Consumer Electronics (ICCE)
+  year: 2027
+  themes: [vehicles]
+  figure: /assets/img/pubs/27_EVChargingPKI_ICCE.png
+  pdf: ""
+  doi: ""
+  dataset: ""
+  bibtex: |
+    @inproceedings{evchargingpki2027,
+      title     = {{EV} Charging Network Security by Enhanced {PKI} with Decentralized Certificates Revocation},
+      author    = {Shaik, Muzamil Raheman and Mollah, Muhammad Baqer and Zhang, Yunpeng and Gao, Lu and Lee, Kyu In},
+      booktitle = {IEEE International Conference on Consumer Electronics (ICCE)},
+      year      = {2027},
+      note      = {To appear}
+    }
+  abstract: >-
+    A lightweight, X.509-compatible hierarchical PKI for EV charging networks that distributes
+    certificate revocations through an append-only blockchain ledger instead of centralized
+    revocation lists, so compromised charging stations or vehicles can be revoked immediately.
+    Experiments show low certificate verification overhead and notably shorter revocation
+    propagation delay than traditional PKI.
+
 # ===== 2026 =====
 
 - title: "Cyber Resilience of Critical Water Infrastructure: Evaluating a Recent Incident by NIST CSF 2.0"

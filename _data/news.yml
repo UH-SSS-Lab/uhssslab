@@ -3,6 +3,9 @@
 # `body` is HTML; you can include <a> tags inline.
 
 - date: Nov 2026
+  body: 'Three new <a href="/publications/">papers</a> from Haoran, Omar, Muzamil, and Baqer accepted at Consumer Electronics (<a href="https://icce.org/2027/" target="_blank" rel="noopener">IEEE ICCE &rsquo;27</a>).'
+
+- date: Nov 2026
   body: 'New <a href="/publications/">paper</a> from Muzamil and Baqer on cyber resilience of water infrastructure accepted at Consumer Communications &amp; Networking Conference (<a href="https://ccnc2026.ieee-ccnc.org/" target="_blank" rel="noopener">IEEE CCNC &rsquo;26</a>).'
 
 - date: Oct 2026
