@@ -288,20 +288,19 @@
 
 - title: "Wearable EEG and Stand-Alone VR for Mobile Neurorehabilitation: A Cortical Comparison of Real, Virtual, and Simulated Upper-Limb Training"
   authors: "<strong>Ahmad Achkar</strong>*, <strong>Omar Achkar</strong>*, George Zouridakis, <strong>Kyu In Lee</strong>"
-  venue: Accepted in IEEE International Conference on Intelligent Mobile Computing (IMC)
+  venue: IEEE International Conference on Intelligent Mobile Computing (IMC)
   year: 2026
   themes: [mobile-wearable, vr-xr]
   figure: /assets/img/pubs/26_NeuroRehab_IMC.png
   pdf: ""
-  doi: ""
+  doi: "https://ieeexplore.ieee.org/document/11811425"
   dataset: ""
   bibtex: |
     @inproceedings{neurorehab2026,
       title     = {Wearable {EEG} and Stand-Alone {VR} for Mobile Neurorehabilitation: A Cortical Comparison of Real, Virtual, and Simulated Upper-Limb Training},
       author    = {Achkar, Ahmad and Achkar, Omar and Zouridakis, George and Lee, Kyu In},
       booktitle = {IEEE International Conference on Intelligent Mobile Computing (IMC)},
-      year      = {2026},
-      note      = {To appear}
+      year      = {2026}
     }
   abstract: >-
     A wearable-EEG and stand-alone-VR proof-of-concept that compares cortical motor
