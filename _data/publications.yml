@@ -241,15 +241,16 @@
   themes: [vr-xr]
   award_note: "Best Paper Candidate"
   figure: /assets/img/pubs/26_EchoMark_ICME.png
-  pdf: ""
-  doi: ""
+  pdf: /papers_pdf/26_EchoMark_ICME.pdf
+  doi: "https://ieeexplore.ieee.org/document/11791754"
   dataset: ""
   bibtex: |
     @inproceedings{echomark2026,
       title     = {EchoMark: Acoustic Environment Matching with Watermarked Room Impulse Response},
       author    = {Huang, Chenpei and Yao, Lingfeng and Wang, Lening and Zhang, Lan and Chen, Xun and Lee, Kyu In and Pan, Miao},
       booktitle = {IEEE International Conference on Multimedia and Expo (ICME)},
-      year      = {2026}
+      year      = {2026},
+      doi       = {10.1109/ICME66108.2026.11791754}
     }
   abstract: >-
     EchoMark is the first watermarked acoustic environment matching (AEM) framework,
