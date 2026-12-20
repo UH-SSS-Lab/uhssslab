@@ -7,6 +7,31 @@
 
 # ===== 2027 =====
 
+- title: "Peripheral SSVEP Stimuli on a VR HMD as a Hands-Free Trigger for Head-Gaze Selection"
+  authors: "<strong>Jinwook Kim</strong>, <strong>Kyu In Lee</strong>"
+  venue: Accepted in IEEE International Winter Conference on Brain-Computer Interface (BCI)
+  year: 2027
+  themes: [vr-xr]
+  figure: /assets/img/pubs/27_PeripheralSSVEP_BCI.png
+  pdf: ""
+  doi: ""
+  dataset: ""
+  bibtex: |
+    @inproceedings{peripheralssvep2027,
+      title     = {Peripheral {SSVEP} Stimuli on a {VR} {HMD} as a Hands-Free Trigger for Head-Gaze Selection},
+      author    = {Kim, Jinwook and Lee, Kyu In},
+      booktitle = {IEEE International Winter Conference on Brain-Computer Interface (BCI)},
+      year      = {2027},
+      note      = {To appear}
+    }
+  abstract: >-
+    An SSVEP stimulus design that flickers LEDs around the lenses of a VR headset, in the
+    peripheral vision area, instead of on virtual objects. In an offline study with 18
+    participants, the peripheral stimuli were rated more comfortable than central ones and,
+    while unable to encode multiple frequencies, separated the focused state from rest with
+    about 70% user-dependent accuracy. An online system pairs head-gaze targeting with this
+    trigger for hands-free selection in a driving game and a fruit-catching game.
+
 - title: "How Little Is Enough? On-Device Interaction-Edge Hand-Tracking Authentication on a Commercial Virtual Reality Headset"
   authors: "<strong>Haoran Li</strong>, <strong>Omar Achkar</strong>, Xin Fu, <strong>Kyu In Lee</strong>"
   venue: Accepted in IEEE International Conference on Consumer Electronics (ICCE)

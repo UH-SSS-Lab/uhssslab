@@ -2,6 +2,9 @@
 # `date` is the display label (Month YYYY).
 # `body` is HTML; you can include <a> tags inline.
 
+- date: Dec 2026
+  body: 'New <a href="/publications/">paper</a> from Jinwook accepted at Winter Conference on Brain-Computer Interface (<a href="https://brain.korea.ac.kr/bci2027/" target="_blank" rel="noopener">IEEE BCI &rsquo;27</a>).'
+
 - date: Nov 2026
   body: '<a href="https://jinwook.me/" target="_blank" rel="noopener">Jinwook Kim</a> joined our lab as a postdoctoral researcher. Welcome!'
 
