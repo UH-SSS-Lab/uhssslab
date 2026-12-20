@@ -8,7 +8,7 @@
 # ===== 2027 =====
 
 - title: "Peripheral SSVEP Stimuli on a VR HMD as a Hands-Free Trigger for Head-Gaze Selection"
-  authors: "<strong>Jinwook Kim</strong>, <strong>Kyu In Lee</strong>"
+  authors: "<strong>Jinwook Kim</strong>, Jihyeon Lee, Taesu Kim, Jeongmi Lee, <strong>Kyu In Lee</strong>"
   venue: Accepted in IEEE International Winter Conference on Brain-Computer Interface (BCI)
   year: 2027
   themes: [vr-xr]
@@ -19,7 +19,7 @@
   bibtex: |
     @inproceedings{peripheralssvep2027,
       title     = {Peripheral {SSVEP} Stimuli on a {VR} {HMD} as a Hands-Free Trigger for Head-Gaze Selection},
-      author    = {Kim, Jinwook and Lee, Kyu In},
+      author    = {Kim, Jinwook and Lee, Jihyeon and Kim, Taesu and Lee, Jeongmi and Lee, Kyu In},
       booktitle = {IEEE International Winter Conference on Brain-Computer Interface (BCI)},
       year      = {2027},
       note      = {To appear}
