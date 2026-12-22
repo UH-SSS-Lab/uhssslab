@@ -48,7 +48,10 @@ nav:
   - { title: "Publications", url: "/publications/" }
   - { title: "News",         url: "/news/" }
   - { title: "Teaching",     url: "/teaching/" }
-  - { title: "Open Positions", url: "/contact/" }
+  # Open Positions tab is hidden for now. To bring it back: uncomment the line
+  # below, set `published: true` in contact.md, and restore the "Join the lab"
+  # button in index.html.
+  # - { title: "Open Positions", url: "/contact/" }
 
 # =============================================================================
 # Build settings; you generally do not need to edit anything below here

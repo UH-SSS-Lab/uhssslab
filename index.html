@@ -39,7 +39,9 @@ title: Home
       <p class="cyber-tagline">{{ site.description }}</p>
       <div class="hero-cta">
         <a class="btn btn-ghost" href="{{ '/research/' | relative_url }}">Our research</a>
+        {% comment %}Hidden while the Open Positions page is offline. Delete this line and the endcomment line to restore.
         <a class="btn btn-ghost" href="{{ '/contact/' | relative_url }}">Join the lab</a>
+        {% endcomment %}
       </div>
     </div>
     {% if site.logo %}

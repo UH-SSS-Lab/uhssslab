@@ -2,6 +2,8 @@
 layout: page
 title: Open Positions
 permalink: /contact/
+# Page is hidden for now. Set to true (or delete this line) to publish it again.
+published: false
 body_class: page-contact
 kicker: Join the lab
 subtitle: We're recruiting <strong>PhD students</strong> and <strong>postdocs</strong> who want to build secure systems for mobile, IoT, and vehicular environments.
