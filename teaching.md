@@ -81,7 +81,7 @@ permalink: /teaching/
  <div class="course-book-col">
  {% if course.book_image %}
  <figure class="book-figure">
- <img src="{{ course.book_image | relative_url }}" alt="{{ course.title }} textbook cover" loading="lazy">
+ <img src="{{ course.book_image | relative_url }}" alt="{% if course.book_alt %}{{ course.book_alt }}{% else %}{{ course.title }} textbook cover{% endif %}" loading="lazy">
  {% if course.book_authors or course.book_edition %}
  <figcaption>
  {% if course.book_edition %}<span>{{ course.book_edition }}</span>{% endif %}

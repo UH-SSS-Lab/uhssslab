@@ -83,4 +83,4 @@ Dr. Lee is currently an Assistant Professor in the Department of Information Sci
 
 ## Teaching
 
-Dr. Lee teaches Fundamentals of Information Security (CIS 2337), Principles of Cybersecurity (CIS 6321), and Digital Forensics (CIS 4357) at the University of Houston. See the [Teaching page]({{ '/teaching/' | relative_url }}) for the full list of courses and semesters offered.
+Dr. Lee teaches Fundamentals of Information Security (CIS 2337), Principles of Cybersecurity (CIS 6321), Digital Forensics (CIS 4357), and Control Systems Security (CIS 6357) at the University of Houston. See the [Teaching page]({{ '/teaching/' | relative_url }}) for the full list of courses and semesters offered.
